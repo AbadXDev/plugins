@@ -1,0 +1,7 @@
+dist/
+pr-report.md
+reims-go-cli
+reims-go-cli.exe
+node_modules/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,26 @@
+{
+    "schema":  1,
+    "plugins":  [
+                    {
+                        "trust":  "official",
+                        "id":  "official.lang.zh-tw",
+                        "kind":  "locale",
+                        "version":  "1.0.0",
+                        "tags":  [
+                                     "locale",
+                                     "i18n",
+                                     "zh-TW",
+                                     "traditional-chinese",
+                                     "繁體中文"
+                                 ],
+                        "sha256":  "2ff6ad79357035d68bbebe0e3700e8ef2b30d4d9ef44181532959a4525cbfbc6",
+                        "channel":  "stable",
+                        "repo":  "reims-go/lang-zh-tw",
+                        "asset":  "official.lang.zh-tw-1.0.0.zip",
+                        "changelog":  {
+                                          "zh-CN":  "首个正式版本：完整覆盖全部 7 个语系域（1183/1183 条，100% 覆盖率），含 macOS 繁体中文术语表与内置扩展名称本地化。",
+                                          "en-US":  "Initial stable release: 100% coverage across all 7 domains (1183/1183 keys), including Traditional Chinese macOS glossary and built-in plugin manifest overrides."
+                                      }
+                    }
+                ]
+}
