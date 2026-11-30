@@ -21,6 +21,28 @@
                                           "zh-CN":  "首个正式版本：完整覆盖全部 7 个语系域（1183/1183 条，100% 覆盖率），含 macOS 繁体中文术语表与内置扩展名称本地化。",
                                           "en-US":  "Initial stable release: 100% coverage across all 7 domains (1183/1183 keys), including Traditional Chinese macOS glossary and built-in plugin manifest overrides."
                                       }
+                    },
+                    {
+                        "trust":  "community",
+                        "id":  "community.lang.ko-kr",
+                        "kind":  "locale",
+                        "version":  "1.0.0",
+                        "tags":  [
+                                     "locale",
+                                     "i18n",
+                                     "ko-KR",
+                                     "korean",
+                                     "한국어"
+                                 ],
+                        "sha256":  "9e4dca0c87afd550e4988c33043d1437c4031ed0da279ac26d98425a76bb2157",
+                        "channel":  "stable",
+                        "repo":  "jinhyeok694/reims-go-lang-ko-kr",
+                        "asset":  "community.lang.ko-kr-1.0.0.zip",
+                        "changelog":  {
+                                          "zh-CN":  "首个正式版本：完整覆盖全部 7 个语系域（1183/1183 条，100% 覆盖率），含 macOS 韩语官方术语表与内置扩展名称本地化。",
+                                          "en-US":  "Initial stable release: 100% coverage across all 7 domains (1183/1183 keys), including Korean macOS glossary and built-in plugin manifest overrides.",
+                                          "ko-KR":  "첫 정식 버전: 7개 언어 영역 전체 100% 번역(1183/1183개 키), macOS 한국어 공식 용어집과 내장 플러그인 이름 현지화 포함."
+                                      }
                     }
                 ]
 }
