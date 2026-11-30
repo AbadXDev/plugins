@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "updated_at": "2026-11-30T11:10:32.226Z",
+  "plugin_count": 2,
+  "withdrawn_count": 0,
+  "entries": [
+    {
+      "id": "official.lang.zh-tw",
+      "version": "1.0.0",
+      "channel": "stable",
+      "sha256": "2ff6ad79357035d68bbebe0e3700e8ef2b30d4d9ef44181532959a4525cbfbc6"
+    },
+    {
+      "id": "community.lang.ko-kr",
+      "version": "1.0.0",
+      "channel": "stable",
+      "sha256": "9e4dca0c87afd550e4988c33043d1437c4031ed0da279ac26d98425a76bb2157"
+    }
+  ]
+}
